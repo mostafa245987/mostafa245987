@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://mostafamohamed321.netlify.app/"><strong>Portfolio — mostafamohamed321.netlify.app</strong></a>
+  <a href="https://mostafamohamed212.netlify.app/"><strong>Portfolio — mostafamohamed212.netlify.app</strong></a>
 </p>
 
 <p align="center">
@@ -53,5 +53,5 @@
 <p align="center">
   <a href="https://mostafa245987.github.io/Planner/">Planner (live)</a> ·
   <a href="https://github.com/mostafa245987/Planner">Planner repo</a> ·
-  <a href="https://mostafamohamed321.netlify.app/">Portfolio projects</a>
+  <a href="https://mostafamohamed212.netlify.app/">Portfolio projects</a>
 </p>
