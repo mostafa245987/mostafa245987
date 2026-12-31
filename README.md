@@ -1,9 +1,8 @@
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-    <img alt="MOSTAFA — Junior Data Engineer" src="assets/header-dark.svg" width="880">
+    <img alt="MOSTAFA — Junior Data Engineer. ETL pipelines, Machine Learning, Power BI dashboards" src="assets/header-dark.svg" width="880">
   </picture>
 </p>
 
@@ -32,6 +31,14 @@
     <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg">
     <img alt="Highlights: 7 public repos, 3.5 first-year GPA, 93.5% NTI AI score, 3 programs and certs" src="assets/stats-dark.svg" width="880">
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/certs-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/certs-light.svg">
+    <img alt="Certifications: NTI Artificial Intelligence (80 hours, 93.5%), Huawei HCIA AI V4.0, DEPI AI & Data Science trainee" src="assets/certs-dark.svg" width="880">
   </picture>
 </p>
 
